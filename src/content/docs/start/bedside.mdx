@@ -12,14 +12,16 @@ import BedsideGuideDiagram from '../../../components/BedsideGuideDiagram.astro';
 
 ## Assess and act
 
-Use **Body exam** at the bottom when you have time to examine a stable patient. After **2.5 seconds**, the chart updates and **Exam findings** brings the recorded observations together. Select a body part to read its finding and see its available actions. On critical referrals, the site card shows the newest bedside finding first. After treatment, a new exam lets you compare changes.
+Use **Body exam** at the bottom to examine a stable patient. Select a site directly on the patient to see its findings and available procedures on the left. Open the patient chart for **Exam findings** and the care log. The chart groups questions for the patient, questions for their companion, and the doctor's own checks. If the patient cannot answer, you can still ask the companion and examine the patient.
+
+The status cards above the bed appear as exams reveal findings. Red marks a finding that blocks transfer, yellow marks an unresolved finding, and a green check marks a correction. Site findings appear below the defibrillator. Click a device on its table to use its controls. The book at the lower right opens the bedside handbook.
 
 For an urgent problem, use the available action as soon as the bedside supports it. The boxed **Me** thought at lower left suggests what to look at next. It can point out a fresh reading or action the bedside is waiting for.
 
-| Select on the body chart | Actions to look for |
+| Select on the patient | Actions to look for |
 | --- | --- |
 | Head | Fit the bag and mask or take a temperature. |
-| Chest | Connect ECG leads, start manual CPR, or place both defibrillator pads on their numbered guides. Then open the defibrillator to use its controls. |
+| Chest | Connect ECG leads, use the compression controls for the available equipment, or place both defibrillator pads on their numbered guides. Then open the defibrillator to use its controls. |
 | Hand or forearm | Check a pulse. Select a hand for the finger probe or glucose check. Select a forearm for eligible medicine and IV procedures. |
 | Upper arm | Fit the cuff and take a blood-pressure reading. You can return to another action while the cuff cycles. |
 | Injured site | Read the finding and look for an available wound or joint procedure. The action applies to the selected body part. |
@@ -28,13 +30,13 @@ The monitor groups ECG and HR, pleth and SpO₂, and the latest cuff reading (NI
 
 <Aside title="Space gives one manual compression">
 
-Start CPR at the chest, then tap and release **Space** for each compression. The mouse stays free for leads, probes, and other tools. **Stop CPR** is in the bottom controls, including when the defibrillator is open.
+At a bedside without a compressor, start CPR at the chest, then tap and release **Space** for each compression. The mouse stays free for leads, probes, and other tools. **Stop CPR** is in the bottom controls, including when the defibrillator is open.
 
 </Aside>
 
 ## Reach medicines quickly
 
-Open **Medicines** from the bedside or choose an eligible forearm action. For a dose that needs forearm access, choose the side at the top of the Medicines panel. The body chart stays on the site you were inspecting. Check the name, batch purity, and price before giving it. See [Medicines and treatment stock](../../reference/procedures/medicines/) for the batch and page controls. Use **Pin Quick care action** to put a frequently used action one click closer. A disabled action can point to missing stock, a required device, or a finding that needs a fresh check.
+Open **Medicines** from the bedside or choose an eligible forearm action. For a dose that needs forearm access, choose the side at the top of the Medicines panel. The bedside keeps your selected site while you choose a dose. Check the name, batch purity, and price before giving it. See [Medicines and treatment stock](../../reference/procedures/medicines/) for the batch and page controls. Use **Pin Quick care action** to put a frequently used action one click closer. A disabled action can point to missing stock, a required device, or a finding that needs a fresh check.
 
 Opening the medicine tray is free. If you confirm an eligible dose, the pack and any required syringe are used even if the patient doesn't respond. You can treat first and record or revise the working diagnosis later.
 
@@ -50,7 +52,7 @@ Opening the medicine tray is free. If you confirm an eligible dose, the pack and
 
 You need a fitted sampler to book a visit that calls for a glucose check. If you remove it after booking, some patients can still be admitted with the rest of the required equipment and supplies in place. Do the **Body exam**, ask what the patient or witness saw, then select a hand on the body diagram. If you see **Refer without glucose test**, use it to call the Medbay crew. Record a working diagnosis based on what you found. If the cause is still unclear and the chart offers **Cause still unclear**, use that option. Finish the remaining checks and hand over once the patient is stable and the crew has arrived.
 
-After closing the visit, **Case review** lets you compare findings, interventions, and the outcome on one timeline. Open a recorded exam to see what the body chart showed at that point.
+After closing the visit, **Case review** lets you compare findings, interventions, and the outcome on one timeline. Open a recorded exam to see the findings recorded at that point.
 
 [See observation, discharge, and handover controls](../../reference/procedures/ending-a-visit/)
 
@@ -61,4 +63,4 @@ After closing the visit, **Case review** lets you compare findings, intervention
 
 ## In the game
 
-<WikiShot name="bedside-map" version="0.17.40" alt="Bedside body chart with R on the left and L on the right" caption="Use R and L on the diagram. The patient’s right is on the left side of your screen." />
+<WikiShot name="bedside-map" version="0.17.40" alt="Bedside body chart with R on the left and L on the right" caption="The earlier interface marked the patient’s sides R and L. On the current bedside, select the patient directly. Their right is still on your left." />

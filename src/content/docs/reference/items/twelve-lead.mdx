@@ -5,7 +5,11 @@ description: "Acquire and read a diagnostic ECG with a fitted M3 or M4."
 
 import WikiShot from '../../../../components/WikiShot.astro';
 
-Fit the recorder and power the M3 or M4. At the chest, attach ECG and keep the signal readable. Choose **Acquire 12-lead** at the chest or under **Diagnostics**, then **Read twelve leads** to check the printout and its age. The monitor's **Save ECG** captures a separate short strip.
+Fit the recorder and power the M3 or M4. Attach ECG leads at the chest, keep the signal readable, then choose **Acquire 12-lead**. The new paper opens as soon as recording finishes. Use **Read twelve leads** to reopen it and check when it was recorded. The monitor's **Save ECG** opens a separate bedside rhythm strip.
+
+## Read the paper
+
+All 12 leads share one paper in a four-column, three-row grid. Switch between **0–2.5 s** and **2.5–5 s** to see the whole five-second recording, or select a lead label to enlarge that lead. New twelve-lead recordings and bedside rhythm strips use a 250 Hz sample rate and a grid calibrated at 25 mm/s and 10 mm/mV. Older recordings retain their original samples and scale.
 
 A fitted recorder can also be used on other visits. For example, a suspected stroke chart can return sinus rhythm with no regional ST elevation. Use the speech and movement findings to assess the original complaint.
 
@@ -24,4 +28,4 @@ A fitted recorder can also be used on other visits. For example, a suspected str
 
 ## In the game
 
-<WikiShot name="twelve-lead-printout" version="0.17.35" alt="A twelve-lead printout with the capture age above its twelve labeled traces" caption="Read the age at the top. If the patient's condition has changed, go back and collect a fresh printout." />
+<WikiShot name="twelve-lead-printout" version="1.0.151" alt="Calibrated ECG paper with all twelve leads, their labels, and the two time-window controls" caption="The Chinese practice capture shows the 12 leads together. Use the buttons under the paper to switch windows." />

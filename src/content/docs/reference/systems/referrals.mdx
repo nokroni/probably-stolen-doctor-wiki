@@ -3,13 +3,14 @@ title: "Referrals and the Night Relief Desk"
 description: "Schedule extra appointments and dispatches, visit the nighttime desk, and request authorized ward updates."
 ---
 
-import WikiShot from '../../../../components/WikiShot.astro';
-
 ## Daytime referrals
 
-- **Complex care referrals** costs 350 in Wild’s Network and requires Grade II. Buying it turns on the **Extra patient** switch at the empty bedside. When the switch is on, an eligible day can get one extra appointment after the ordinary clinic visit. The patient must still match your equipment and supplies. Starting in 0.17.104, the purchase includes the Night Desk introduction. Existing referral buyers receive the introduction when they load their save.
-- **Ward overflow referrals** costs 2,000 in the advanced section. It requires Grade IV, a fully paid shop, and **Complex care referrals**. Once unlocked, cycle the dispatch titles at the empty bed to **Ward overflow**, then choose **Book dispatch**. Dispatch selects a case your fitted equipment and available stock can support. If the button shows **No matching call**, your setup currently matches none of the available cases. For other dispatches that show **Practice call**, complete the rehearsal first. A booked visit can arrive from the next day with the plate on display and the required setup ready. Use **Cancel booking** or defer at the window to change the arrangement.
-- The overflow fund adds 150 Credits to the fee for completed care and caps the payment, supplies included, at 550 Credits. Read the chart’s transfer choices before committing to a demanding visit.
+- **Walk-in clinic neon sign.** From Grade II, put the free sign in the shop display box with the Doctor license plate. After the day’s ordinary clinic visit ends, one extra patient can join your queue while the shop is still open. Removing the sign stops future extra arrivals. Anyone already queued keeps their place.
+- **Complex care referrals** costs 350 in Wild’s Network and requires Grade II. If your clinic has the equipment, power, and supplies for a complex case, Wild can use the extra slot from the sign for that patient. The service includes the Night Desk introduction.
+- **Ward transfers.** At Grade IV, buy **Ward overflow referrals** for 2,000 in Wild’s Network after paying off the shop and unlocking Complex care referrals. At the empty bed, open **Ward transfers** and select **Book ward transfer** when a ward patient is available and your clinic is ready. The ward sends patients when it is full. For completed care it adds 150 Credits to the fee, with a total cap of 550 Credits including supplies.
+- **Area transfers.** Other areas of the station sometimes send a transfer offer. At an empty Grade IV bed, open **Area transfers** to see whether there is an offer or what your setup is missing. Fit the equipment needed to receive patients from every area, supply power, and stock the supplies for the assigned case before choosing **Book area transfer**. The case is assigned when an offer comes in.
+
+You can book a Ward transfer and an Area transfer for the same day. Patients are seen in turn. Check the booking for the earliest arrival, keep your license plate on display, and read the equipment, supplies, or power notice if the patient is waiting at the window. Open the corresponding bedside panel to cancel a booking.
 
 ## Nighttime services
 
@@ -19,24 +20,25 @@ Once you have the introduction, choose the **Night Relief Desk** on the after-ho
 
 | Wild’s Network card | Cost and requirement | What you can do |
 | --- | --- | --- |
-| Night Desk introduction | 180 · Doctor license · Included with Complex care referrals | Visit the desk and shop its small rotating shelf. |
-| Dispensary reserve | 280 · introduction | Request one supply family, then pay on pickup. A supply shortage can delay the hold. The slip shows the remaining pickup window. |
+| Night Desk introduction | 180 · Doctor license · Included with Complex care referrals | Visit the desk and shop its rotating shelves. |
+| Dispensary reserve | 280 · introduction | Reserve an eligible rare supply and pay on pickup. A shortage can delay the hold. The slip shows the pickup window. |
 | Community clinic contacts | 425 · introduction and Grade II | Confirm an eligible community referral through the desk. The request can wait until your clinic is ready. |
 | Ward correspondence | 550 · introduction and Grade II (since 0.17.104) | Request a patient-authorized ward update for an eligible transfer. |
 | Mutual-aid supply agreement | 900 · introduction, Grade IV, paid shop, and Ward overflow | Accept a sponsored referral with one prepaid supply. The clinic only bills its own consumed stock. An unused sponsored item returns to the sponsor. |
 
 ## At the desk
 
-The Night Relief Desk always shows **Shelf**, **Reserve**, **Ward**, and **Referrals**. The tabs point you to Wild’s Network when a service still needs to be purchased, and Ward tells you when there are no transfer slips. Choose **Return to shop** when you’re done. If the game warns that items are still on the ground, cancel to stay and pick them up.
+Your balance and clinical services are on the left. Look for **Dressings & tools**, **Medicines**, and **Resuscitation & fluids** on the three shelves on the right. The selection changes between shipments and favors supplies your clinic is missing.
 
-- **Shelf.** Check the supply and current quote, then choose **Pick up supplies**. It goes into a free slot in your worn bag or a pocket. During a medical shortage, the desk keeps one Basic Bandage for sale each open night. Once bought, it stays sold out for that night.
-- **Reserve.** You can have one hold at a time. Request dressings or sealed antibiotics. Grade IV also allows a request for restricted medical supplies. Pay on pickup. Once the delivery is ready, you get two open pickup nights. A delay or closure can hold off the start of that window. You can cancel an outstanding order. After collecting one, open the shop three more times before requesting the next.
+1. Drag the goods you want to the **Checkout counter** in front of the attendant.
+2. Click the attendant to open the payment panel. Check the items and total, then pay for the goods on the counter.
+3. Put away what you bought and choose **Return to shop** in the lower right. If the game warns that items are on the ground, stay and pick them up.
+
+## Clinical services
+
+- **Reserve.** You can have one rare supply order at a time and pay on pickup. Once the delivery is ready, you get two open pickup nights. A delay or closure can hold off the start of that window. You can cancel an outstanding order. After collecting it, open the shop three more times before requesting the next. The desk honors older orders for dressings and antibiotics.
 - **Referrals.** Use **Community clinic contacts** to confirm community referrals. If you have an eligible follow-up slip, you can also confirm it here. The visit can take place from the next day. If your clinic is missing required stock or equipment, the desk holds the booking until you can take it.
 - **Ward.** Pick the relevant slip and read the transfer reply. With **Ward correspondence**, use **Request a signed ward update** when it is available. The patient must have authorized the update and the ward must have signed it. A signed intake confirms what the ward received. Check a later signed entry for news of the patient's condition. After reading the update at the desk, you can reopen it in [Case Review](../case-review/). If the update includes a check-in request from the patient, choose **Book the requested check-in** to arrange a free chat at the counter from the next shop opening.
 - **Mutual aid.** Read which supply is included before booking. The clinic still needs the rest of the listed equipment and stock. The sponsor’s item is for this visit and does not go into your sellable stock. It goes back unused after care. Completed paid care gets the same 150 Credit supplement and 550 Credit budget as Ward overflow.
 
 [Licensing and daily appointments](../progression/) · [Observation and transfer procedures](../../procedures/transfer/)
-
-## In the game
-
-<WikiShot name="night-shelf" version="0.17.78" alt="Earlier Night Relief Desk shelf in Simplified Chinese, showing the price, pickup button and return button" caption="Earlier layout. Check the item and price before choosing Pick up supplies. Use Return to shop at the bottom to leave." />

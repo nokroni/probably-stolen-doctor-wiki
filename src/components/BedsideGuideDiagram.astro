@@ -6,24 +6,24 @@ interface Props {
 const { language = 'en' } = Astro.props;
 const copy = language === 'zh-CN' ? {
   title: '床旁界面示意',
-  body: '人体图',
+  body: '患者',
   sides: '屏幕左侧是病人的右侧',
   monitor: '监护仪',
   monitorDetail: '观察波形，确认读数是否更新',
   hint: '我',
   hintDetail: '不知道先做什么时，看左下角',
   actions: '底部操作栏',
-  actionsDetail: '全身检查 · 药品 · 停止操作',
+  actionsDetail: '全身检查 · 转交医疗舱 · 停止操作',
 } : {
   title: 'Bedside layout at a glance',
-  body: 'Body chart',
+  body: 'Patient',
   sides: 'The patient’s right is on your left',
   monitor: 'Monitor',
   monitorDetail: 'Watch the waveforms and check when readings update',
   hint: 'Me',
   hintDetail: 'Look to the lower left for your next step',
   actions: 'Bottom controls',
-  actionsDetail: 'Body exam · Medicines · Stop controls',
+  actionsDetail: 'Body exam · Medbay handover · Stop controls',
 };
 ---
 
