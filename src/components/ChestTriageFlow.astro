@@ -1,0 +1,147 @@
+---
+interface Props {
+  language?: 'en' | 'zh-CN';
+}
+
+const { language = 'en' } = Astro.props;
+const copy = language === 'zh-CN' ? {
+  title: '胸痛分诊流程',
+  stability: '接诊后，先看呼吸和循环是否稳定',
+  urgent: ['病情不稳', '先支持呼吸或循环。开放呼叫时，尽早联系医疗舱。'],
+  stable: ['病情稳定', '接上心电导联。有设备时，测血压和血氧。'],
+  workup: '有记录仪就尽早采集十二导联，同时问病史、做全身检查',
+  decision: '检查结果指向哪里？',
+  coronary: ['怀疑冠脉问题', '心电图出现明确的急症线索时，按冠脉提示处置。胸口仍有压迫感、报告未见局部 ST 段抬高时，按提示查心肌标志物。'],
+  markerResults: ['肌钙蛋白升高 → NSTEMI', '肌钙蛋白在正常范围，仍怀疑冠脉问题 → 不稳定型心绞痛'],
+  coronaryEnd: '按结果更新诊断，再交接。',
+  other: ['怀疑其他急症', '按线索做床旁检查，或查看已有的转诊 CT。需要医疗舱时，可以先呼叫，再继续检查。'],
+  local: ['适合本地留观', '反流病例选胸部，点「坐直休息」。留观结束后再查一次，符合条件就办理离诊。'],
+} : {
+  title: 'Chest pain triage flow',
+  stability: 'At admission, check breathing and circulation',
+  urgent: ['Unstable', 'Support breathing or circulation first. Call Medbay early when offered.'],
+  stable: ['Stable', 'Connect the ECG. Check blood pressure and oxygen saturation if equipped.'],
+  workup: 'Start an early 12-lead if equipped. Take the history and examine the patient while it records.',
+  decision: 'What do the findings point to?',
+  coronary: ['Coronary concern', 'Follow the urgent coronary prompts for a clear acute ECG pattern. For ongoing pressure without regional ST elevation, run markers when prompted.'],
+  markerResults: ['Troponin rises → NSTEMI', 'Troponin in range with persistent concern → Unstable angina'],
+  coronaryEnd: 'Update the diagnosis to match the findings, then hand over.',
+  other: ['Other urgent cause', 'Use focused tests or read an available transfer scan. Book Medbay early when offered and continue the workup.'],
+  local: ['Local observation', 'For reflux, select Chest and click Rest upright. Observe, recheck, and discharge when ready.'],
+};
+---
+
+<figure class="chest-flow" lang={language}>
+  <figcaption>{copy.title}</figcaption>
+  <ol class="flow" role="list">
+    <li><strong class="decision">{copy.stability}</strong></li>
+    <li>
+      <ul class="branches intake" role="list">
+        <li class="node urgent"><strong>{copy.urgent[0]}</strong>{copy.urgent[1]}</li>
+        <li class="node"><strong>{copy.stable[0]}</strong>{copy.stable[1]}</li>
+      </ul>
+    </li>
+    <li class="workup"><strong class="decision">{copy.workup}</strong></li>
+    <li><strong class="decision">{copy.decision}</strong></li>
+    <li>
+      <ul class="branches routes" role="list">
+        <li class="node">
+          <strong>{copy.coronary[0]}</strong>{copy.coronary[1]}
+          <ul class="marker-paths" role="list">
+            {copy.markerResults.map((result) => <li>{result}</li>)}
+          </ul>
+          <span class="handover">{copy.coronaryEnd}</span>
+        </li>
+        <li class="node"><strong>{copy.other[0]}</strong>{copy.other[1]}</li>
+        <li class="node"><strong>{copy.local[0]}</strong>{copy.local[1]}</li>
+      </ul>
+    </li>
+  </ol>
+</figure>
+
+<style>
+  .chest-flow {
+    container-type: inline-size;
+    margin-inline: 0;
+    padding: clamp(.75rem, 2vw, 1.1rem);
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: .7rem;
+    background: var(--sl-color-bg-sidebar);
+    color: var(--sl-color-text);
+  }
+
+  figcaption {
+    margin-block-end: .75rem;
+    color: var(--sl-color-white);
+    font-weight: 700;
+  }
+
+  .flow, .branches, .flow > li, .branches > li {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .flow > li + li::before {
+    display: block;
+    color: var(--sl-color-text-accent);
+    text-align: center;
+    line-height: 1.45rem;
+    content: '↓' / '';
+  }
+
+  .branches {
+    display: grid;
+    gap: .5rem;
+  }
+
+  .routes { align-items: start; }
+
+  .decision, .branches > .node {
+    display: block;
+    padding: .6rem .7rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: .4rem;
+    background: var(--sl-color-bg);
+    font-size: .9rem;
+    line-height: 1.45;
+  }
+
+  .decision {
+    border-color: var(--sl-color-text-accent);
+    text-align: center;
+  }
+
+  .workup .decision { border-style: dashed; }
+  .branches > .urgent { border-inline-start: .25rem solid var(--sl-color-orange); }
+
+  .node strong {
+    display: block;
+    margin-block-end: .2rem;
+    color: var(--sl-color-white);
+  }
+
+  .marker-paths {
+    display: grid;
+    gap: .25rem;
+    margin: .5rem 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .marker-paths li {
+    margin: 0;
+    padding-inline-start: .5rem;
+    border-inline-start: 2px solid var(--sl-color-text-accent);
+  }
+
+  .handover { color: var(--sl-color-white); }
+
+  @container (min-width: 25rem) {
+    .intake { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  @container (min-width: 35rem) {
+    .routes { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+</style>

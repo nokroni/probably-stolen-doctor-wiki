@@ -1,19 +1,43 @@
 ---
 title: Chest pain
-description: Compare chest wall pain, reflux, acute coronary syndrome, heart attack and suspected pulmonary embolism.
+description: Follow Doctor 1.1.16 chest-pain triage, from early ECG and cardiac markers to observation or Medbay handover.
 ---
 
-Use **Ask about the pain** if shown. Ask when it started, what brings it back, and whether breathing, motion or meals change it. Use **Body exam** and select the chest to distinguish focal tenderness, differences in breathing and symptoms at rest.
+import ChestTriageFlow from '../../../../components/ChestTriageFlow.astro';
+
+In Doctor 1.1.16, use the bedside hint to prioritize breathing or circulation support when the patient is unstable. If **Call Medbay** is available, you can book transport and keep working while the crew is on its way.
+
+With a powered recorder fitted, select **Chest**, choose **Attach ECG**, then **Acquire 12-lead**. While it records, use **Patient chart → History → Ask about symptoms** and run **Body exam**. Ask when the pain began and whether it changes with breathing, movement, meals, or rest. Compare chest tenderness and breathing on both sides. Check cuff pressure and finger oxygen saturation if equipped.
+
+<ChestTriageFlow />
+
+## When to check cardiac markers
+
+Use the marker test when chest pressure still suggests a coronary cause, the 12-lead shows no regional ST elevation, and the bedside hint asks for markers. With a fitted and powered [Bedside lab](../../items/bedside-lab/), select either forearm and click **Check chemistry**.
+
+1. Drag the sampler to the marked contact. Then drag the filled sampler to the analyzer slot.
+2. Keep the patient monitored. Docking starts a single eight-second in-game panel, and the result is filed automatically. Read it beside the forearm or under **Care log** in the chart.
+3. In this pair of coronary cases, a rise in troponin supports **Non-ST-elevation myocardial infarction (NSTEMI)**. Troponin within range, with the same concerning history and ECG workup, supports **Unstable angina**. Both paths go to Medbay.
+
+## Why a recorded diagnosis can block handover
+
+Once the history, chest exam, readable ECG, and marker result support a specific diagnosis, **Coronary syndrome** is too broad for handover. A specific diagnosis that conflicts with the troponin result also keeps **Hand over to Medbay** disabled. The bedside hint names your recorded entry and explains the problem. In **Patient chart**, click **Select diagnosis** and update the entry to match the findings. You can hand over once the crew arrives and the remaining care requirements are met.
+
+If the equipment prevents a complete workup, finish the available checks and use a provisional diagnosis the chart accepts, such as **Coronary syndrome** or **Cardiovascular cause uncertain** on the coronary route. You can still book Medbay for monitored transfer.
+
+## Compare the findings
 
 | Condition | Distinguishing findings in the game | Care and disposition |
 | --- | --- | --- |
-| Acid reflux (GERD) | Burning after meals or lying down, sour taste, even breathing. Pressing the chest does not reproduce it. | **Rest upright** when offered. Wait through observation and repeat the chest exam before discharge. |
+| Acid reflux (GERD) | Burning after meals or lying down, sour taste, even breathing. Pressing the chest does not reproduce it. | Select **Chest**, then click **Rest upright**. After observation, repeat the exam before **Discharge patient**. |
 | Chest wall strain or cough-related chest wall pain | Movement or coughing hurts, and checking one spot brings back the pain with airflow on both sides. | Reassess after rest. On a cough presentation, check temperature if requested and compare with [pneumonia](../infection/). |
-| Coronary syndrome or myocardial infarction | Pressure at rest, sweating, pain toward the shoulder or upper abdomen, or worsening waves of discomfort. | With the recorder fitted, use **Acquire 12-lead** and read the regional findings. Persistent pressure still needs attention when the strip shows no regional ST elevation. Call Medbay when the chart offers transfer. |
-| Suspected pulmonary embolism | Sudden pain on breathing or breathlessness after immobility, fast breaths at rest and no wheeze on exam. | File the history and chest findings. Follow the Medbay route. A clear-sounding chest does not clear this simulated visit. |
+| Coronary syndrome or myocardial infarction | Pressure at rest, sweating, pain toward the shoulder or upper abdomen, or worsening waves of discomfort. | Start with a 12-lead. If the marker test is offered, use the result to revise the chart before transfer. |
+| Suspected pulmonary embolism | Sudden pain on breathing or breathlessness after immobility, fast breaths at rest and no wheeze on exam. | File the history and chest findings. Review the transfer scan when offered and follow the Medbay route. |
+| Suspected aortic emergency | Sudden pain spanning the chest and back, with unequal wrist pulses. | Book surgical transfer when offered. Use **Read transfer scan** to check the CT findings if the chart offers it. |
+| Suspected esophageal rupture | Sudden chest and back pain after forceful retching. The chest exam may show reduced airflow on one side. | Call Medbay for surgical review. Read the transfer scan under **History** if available. You can hand over with the suspected diagnosis when no scan is available. |
 | Chest pain, cause unclear | Useful provisional choice when the evidence is incomplete and the chart offers it. | Capture and report the findings. Repeat checks if the patient changes. |
 
-If pressure began after an impact and one side of the chest rises less, check the [chest injury findings in Major trauma](../major-trauma/). When cough accompanies chest discomfort, compare temperature and both sides of the chest under [Fever and infection](../infection/).
+If the pain began after an impact and one side of the chest rises less, check the [chest injury findings in Major trauma](../major-trauma/). When cough accompanies chest discomfort, compare temperature and both sides of the chest under [Fever and infection](../infection/).
 
 ## Local coronary care
 
