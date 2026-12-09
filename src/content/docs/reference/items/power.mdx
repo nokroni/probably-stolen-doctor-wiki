@@ -1,11 +1,19 @@
 ---
 title: "Clinic power"
-description: "Fit native cells or a Current Converter and set up the shared Medical power hub."
+description: "Set up the clinic’s power supply and see how stored reactor energy reduces Current Converter charges."
 ---
 
 Open a device from the equipment rack to reach its power slot. Fitted devices in the same rack draw from the Grade IV **Medical power hub** first. If the hub cannot supply a draw, the device tries its own power source.
 
 Starting with 0.17.108, all four hub slots can hold Energy Cells. Charged cells split each draw evenly. If one runs out during a draw, the others split what remains. Any one slot can hold a Current Converter. When the cells lack enough combined charge for a draw, the hub tries the converter.
+
+## Stored reactor energy and Credits
+
+Since Doctor 1.1.18, a fitted **Current Converter** has used the shop’s stored reactor energy first when powering a device or the power hub during the day. You pay the normal electricity rate for the remaining kJ. If a draw needs **6 kJ** and the shop has **4 kJ** stored, it uses those 4 kJ and charges Credits for **2 kJ**. If the reactor covers the whole draw, the draw costs **0 Credits**.
+
+The clinic counts the stored energy when it checks whether it can afford to admit a patient. That check spends no energy or Credits.
+
+At night, the converter requires the game’s prepaid **Electric Service**.
 
 ## Items and sources
 
@@ -16,7 +24,7 @@ Starting with 0.17.108, all four hub slots can hold Energy Cells. Charged cells 
 | Base-game item | Clinic use |
 | --- | --- |
 | Energy Cell | Fits in a compatible electronic device or the Medical power hub. A new clinic gets two full 100-unit cells, one for the M2 and one for the AED. |
-| Current Converter | Fits compatible devices and the Medical power hub. It must be switched on and loses power in a blackout. Daytime use costs Credits at the base-game rate. Nighttime use requires night power service. |
+| Current Converter | Fits compatible devices and the Medical power hub. Switch it on to use it. It loses power in a blackout. |
 | Recharger | Recharge a removed Energy Cell overnight using the original shop machine. Get replacements and upgrades through normal shop routes. |
 
 ## Related pages
