@@ -4,7 +4,7 @@ description: A spoiler-free player handbook for setting up and running your shop
 template: splash
 hero:
   title: The shop clinic handbook
-  tagline: Set up your bedside, learn the controls, and look up the equipment you need for your next shift.
+  tagline: Doctor 1.3.3 · Set up your shop clinic, find the new controls and take your first patient.
   image:
     file: ../../assets/clinic-monitor.png
     alt: Pixel-art bedside monitor from the Doctor mod
@@ -22,13 +22,20 @@ hero:
 import { LinkCard } from '@astrojs/starlight/components';
 
 <div class="wiki-links">
-  <LinkCard title="Find your way around the bedside" description="Find body exams, device controls, and the bedside handbook." href="./start/bedside/" />
+  <LinkCard title="Find your way around the bedside" description="Follow the new bedside controls for cuff readings, samples, equipment and handover." href="./start/bedside/" />
   <LinkCard title="Read the bedside monitor" description="Compare ECG and breathing waves, and learn what the vital signs mean." href="./start/monitor/" />
-  <LinkCard title="Practice on a manikin" description="Work through a training-only dressing exercise at your own pace." href="./start/practice/" />
+  <LinkCard title="Practice wrapping from the main menu" description="Work through a training-only dressing exercise at your own pace." href="./start/practice/" />
   <LinkCard title="Items and equipment" description="Look up monitors, tools, medicine, crafting ingredients, and compatible base-game items." href="./reference/items/" />
   <LinkCard title="Procedures" description="Find a control, check its requirements, and see how to confirm the action." href="./reference/procedures/" />
   <LinkCard title="Symptoms and conditions" description="Start with what you see, compare possible causes, and find the next in-game check." href="./reference/conditions/" />
   <LinkCard title="Clinic systems" description="Look up licensing, referrals, shop costs, equipment power, and medicine production." href="./reference/systems/" />
 </div>
 
-<p class="wiki-edition">Doctor 1.1.19 · <a href="./start/first-shift/#switch-to-steams-open-beta">Steam open beta setup</a> · <a href="./reference/items/power/#stored-reactor-energy-and-credits">Reactor power</a> · <a href="./licensing/">Licenses and asset credits</a></p>
+## Coming from 1.1.21?
+
+- [Find your way around the new bedside](./start/bedside/). Use **Gear map** to identify equipment. Pads and samples carry over to the next step. Select **Show demo** to watch a gesture.
+- [Book referrals at an empty bed and restock after closing](./reference/systems/referrals/). To try the new bleeding cases, search B1 through B4 in [Practice charts](./start/practice/).
+- [Check what’s holding up a handover](./reference/procedures/ending-a-visit/). After the visit, open [Case review](./reference/systems/case-review/) to see when and why you lost points.
+- [Korean translation files](./start/first-shift/#korean-translation-files) · [Steam change notes](https://steamcommunity.com/sharedfiles/filedetails/changelog/3845472417)
+
+<p class="wiki-edition">Doctor 1.3.3 · <a href="./start/first-shift/#switch-to-steams-open-beta">Steam open beta setup</a> · <a href="./reference/items/power/#stored-reactor-energy-and-credits">Reactor power</a> · <a href="./licensing/">Licenses and asset credits</a></p>

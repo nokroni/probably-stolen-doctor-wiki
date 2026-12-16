@@ -14,14 +14,16 @@ import WikiShot from '../../../../../components/WikiShot.astro';
 | 练习中看到的图形 | 可以想到什么 |
 | --- | --- |
 | 规则的小波、窄尖波、圆波反复出现 | **窦性心律**。同样的轮廓可以更快或更慢，结合心率和症状看。 |
-| 窄尖波又快又齐，小 P 波不容易看见 | 游戏里常见于**室上性心动过速（SVT）**。去摸脉，再看血压。 |
+| 窄尖波又快又齐，小 P 波不容易看见 | 游戏里常见于**室上性心动过速（SVT）**。核对脉搏和血压。 |
 | 尖波之间忽长忽短，看不出规律的 P 波 | <strong>心房颤动（AF）</strong>的线索。指夹脉率可能比心电心率低。 |
 | 连着一串快而宽的波 | 想到**室性心动过速（VT）**。游戏里的室速可以向上、向下、带切迹，也会出现起伏连在一起的 V–U–V 形。 |
 | 波形杂乱，找不到一拍一拍的尖波 | <strong>心室颤动（VF）</strong>的线索。心率可能显示破折号，马上去查病人和脉搏。 |
 | 可靠的波形接近直线，摸不到脉搏 | 想到**心脏停搏**。先确认导联已接好，而且屏幕没有处在放电后的恢复阶段。 |
 | 看得出规律，手腕却摸不到脉搏 | 可能是**无脉性电活动（PEA）**。屏幕有电活动，循环仍然可能停着。去看游戏的急救提示。 |
 
-游戏里，遇到快心律先摸手腕，再结合能取得的血压和床旁提示。室速或室颤与室上速或房颤的电击模式由情境和设备区分。[游戏中的心律与心脏骤停](../../../reference/conditions/rhythms/) · [美国心脏协会心动过速介绍](https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/tachycardia--fast-heart-rate/) · [心房颤动指南](https://www.heart.org/en/health-topics/atrial-fibrillation/why-atrial-fibrillation-af-or-afib-matters) · [成人高级生命支持](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support/)
+遇到快心律，先对照指夹脉率或实时动脉压。两边都没有可靠信号，就点一只手，选**检查脉搏**。
+
+游戏里，看到「同步已开」只说明模式已经打开。等信号或等到超时，都不会按放电收费或扣分。室速时如果真的触发了同步放电，即使患者已经无脉，也算一次治疗尝试。放电后再看心律和循环有没有恢复。若因处置不当扣了分，可在**病例复盘**查看时间和具体操作。[游戏中的心律与心脏骤停](../../../reference/conditions/rhythms/) · [美国心脏协会心动过速介绍](https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/tachycardia--fast-heart-rate/) · [心房颤动指南](https://www.heart.org/en/health-topics/atrial-fibrillation/why-atrial-fibrillation-af-or-afib-matters) · [成人高级生命支持](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support/)
 
 ## 对着游戏画面看波形
 
@@ -33,7 +35,7 @@ import WikiShot from '../../../../../components/WikiShot.astro';
 
 <WikiShot name="ecg-vf" version="0.17.34" alt="绿色心电波形杂乱，亮起 RHYTHM 警报，HR 显示破折号" caption="室颤。整段波形都在乱动，分不出一拍一拍的心跳。" />
 
-<WikiShot name="ecg-pulse-absent" version="0.17.33" alt="心电有规律，HR 为 44，脉搏波一栏提示 AWAIT PULSE，血氧和脉率显示横线" caption="心电检测到每分钟 44 次电活动，脉搏波一栏显示 AWAIT PULSE。旧的蓝色波形还没被刷掉，先看当前状态，再摸一下手腕。" />
+<WikiShot name="ecg-pulse-absent" version="0.17.33" alt="心电有规律，HR 为 44，脉搏波一栏提示 AWAIT PULSE，血氧和脉率显示横线" caption="心电检测到每分钟 44 次电活动，脉搏波一栏显示 AWAIT PULSE。旧的蓝色波形还没被刷掉，看看动脉压有没有实时读数，或查手腕脉搏。" />
 
 </div>
 

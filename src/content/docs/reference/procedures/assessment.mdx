@@ -7,14 +7,14 @@ import WikiShot from '../../../../components/WikiShot.astro';
 
 | Action | Where to find it and what it does |
 | --- | --- |
-| Ask about symptoms | At the counter or above the body chart. Use the available question about onset, pain, cough, exposure, or dizziness. During a follow-up, ask about first aid or repeat the site-specific check when offered. |
+| Ask about symptoms | Read the intake at the counter. At the bedside, open **Patient chart → Interview**. Check the patient and companion sections separately. If the patient cannot speak, look for questions for the companion. |
 | Admit patient | Read the intake, available resources, and payer terms first. Accept at the window or use **Admit patient** on a prepared practice chart. The bedside clock starts when care begins. |
 | Body exam and Exam findings | Use the bottom button. After 2.5 game seconds, open **Exam findings** or select a body site. On critical referrals, the site card shows the finding from the last exam. A newer bedside clue takes precedence when available. Repeat the exam after a change. The exam does not replace a monitor measurement or a witness account. |
 | Examine, open a covering, or read a treatment card | Select the site named in the clue. Some charts let you look beneath clothing, open a boot, or read a treatment card at the bedside. Check the newly exposed site and re-examine if prompted. |
-| Check pulse and Check circulation | Choose a usable hand or forearm for the timed pulse check. On injury charts, **Check circulation** may also appear on a hand or foot downstream of the affected site. A readable ECG and a felt pulse are separate findings. |
-| Select diagnosis | Choose or revise the working diagnosis below the monitor. Use the history, exam, and tests you have. Many charts ask for a supported diagnosis before discharge or handover. Urgent treatment can start earlier. |
+| Check pulse and Check circulation | Select a usable hand for **Check pulse**. Stable SpO₂ with a live pulse rate, or a working ABP line, can satisfy a pulse check. ECG alone, a frozen number or a compression wave cannot. A separate **Check circulation** prompt refers to the indicated hand or foot. |
+| Select diagnosis | Use **Patient chart → Dx & plan → Select diagnosis**. If an exit is blocked by a missing or outdated diagnosis, click the arrow beside the reason. Compare the recorded diagnosis with the latest findings and choose it yourself. Emergency care can start first. |
 
-If the doctor's thought asks for a fresh chest recheck, press **Body exam** again. Then select the chest to read the new finding.
+Select a site, then choose **Tests → This site only**. The little figure marks the target of each test. Choose **All tests** to see other sites again. If a fresh chest exam is requested, repeat **Body exam**, then select the chest to see the result.
 
 [Procedure index](../) · [Items and equipment](../../items/) · [Bedside guide](../../../start/bedside/)
 
@@ -22,4 +22,4 @@ If the doctor's thought asks for a fresh chest recheck, press **Body exam** agai
 
 <WikiShot name="counter-admission" version="0.17.40" alt="Counter choices to bring the patient inside or direct them to Medbay" caption="Read the intake first. A visit with the patient present can offer admission here. Consultations or visits on someone’s behalf have different choices." />
 
-<WikiShot name="exam-findings" version="0.17.40" alt="Exam findings list showing body sites and the age of the examination" caption="Exam findings keeps the outcome and timestamp of the last body exam. Use More sites to reach rows further down." />
+<WikiShot name="exam-findings" version="0.17.40" alt="Exam findings list showing body sites and the age of the examination" caption="This earlier layout shows the last exam and its timestamp. In 1.3.3, use Exam findings after the exam or open Patient chart → Tests." />

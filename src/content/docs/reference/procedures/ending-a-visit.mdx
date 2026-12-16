@@ -5,15 +5,27 @@ description: Complete observation, discharge or hand over the patient, and revie
 
 import WikiShot from '../../../../components/WikiShot.astro';
 
-- **Discharge patient.** Complete the required care, diagnosis, observation and rechecks. The local discharge control turns green when the chart is ready. A minor case can finish without measurements the chart does not need.
-- **Call Medbay and Hand over to Medbay.** Call early on eligible visits and continue care and rechecks until the crew arrives. Complete the chart’s handover checks. When **Ask crew to take over** is available, an early takeover qualifies for a fee if you examined the patient or checked their pulse and are providing effective assisted breathing or click within three seconds of the last compression in an established run. On local-only visits, continue care through observation.
-- **Hand over a critical infection when stock runs out.** After **Body exam**, you can **Call Medbay** if the patient still needs infection treatment and you have no usable dose. Continue the required support and observation, then select a working diagnosis before handover. [BroadGuard](../../items/broadguard/)
-- **Check the receipt.** While the game shows **Settling the bill…**, wait for the paid amount to appear. Return to the window to close out the visit. [Clinic fees and budgets](../../systems/clinic-economy/)
-- **Watch the change after treatment.** A new symptom or genuine deterioration interrupts the observation window. Treat the cause, confirm the relevant findings again, and allow a fresh watch to finish. If a signal drops out, check the probe or line and the patient before deciding what changed.
-- **Check the observation countdown.** Some referred visits show a countdown above **Select diagnosis**. The header reads **ACTIVE CARE** during assisted breathing or while the patient is recovering. It changes to **UNDER OBSERVATION** when the countdown starts. If ECG monitoring drops out, check the leads and equipment. The countdown starts over once the ECG is back and the patient is stable. When it ends, make the fresh checks the chart asks for, then check the discharge control.
-- **Complete specialist and post-operation checks.** In the available ward panel, request and file any required record, compare the marked observations, and finish the offered rehearsal before using specialist equipment. Once a procedure is running, verify pulse, breathing and the probe after a move. **Confirm transfer checks**, **File recovery check**, and **Sign completed observation** require the current findings shown beside them. If a fresh cuff expires, measure again. **Abort procedure** opens a confirmation when available.
-- **Close consultations and visits.** Confirm any eligible deferred consultation, read the receipt, and return to the counter for the reply. Check the disposition before starting another appointment.
-- **Open Case review or Recent cases.** Use the timeline filters, open a retained exam, and compare recorded strips and the timing of treatment. Read an authorized **Signed ward update** when it appears. At a follow-up visit, ask about changes and repeat the requested finding before signing or arranging more care.
+## Read the prompt at the foot of the bed
+
+| What you see | What to do |
+| --- | --- |
+| Observing, with seconds left | Let the timer run. When it says no action is needed, there is no need to repeat the exam or reopen the chart. |
+| Observation paused | Check the reason. Reconnect a loose lead or probe, or address a new symptom and reassess. Observation resumes when conditions are met. |
+| Diagnosis missing | Select **Record it ›** and choose a diagnosis based on the findings. If a recorded diagnosis blocks transfer, check what changed. A cardiac marker result can make an earlier chest pain diagnosis too broad. |
+| Crew called or crew on site | Check the prompt beside the crew status. Select an arrow to address a missing step before choosing **Hand over to Medbay**. A patient may still need emergency care when the crew arrives. |
+| Ready for discharge or handover | Confirm with **Discharge patient** or **Hand over to Medbay**. Opening the chart or following a prompt keeps the patient in your care. |
+
+## Missing medicine, emergencies and surgery
+
+- **Call Medbay** early when the chart allows it. For a critical infection with no usable dose, complete **Body exam**, then maintain the indicated support, observe and select a diagnosis before handover. See [BroadGuard](../../items/broadguard/).
+- Some emergencies offer **Ask crew to take over**. For a fee, complete an exam or pulse assessment and provide effective assisted breathing or click within three seconds of the last compression in an established run. Local-only visits require care in the shop.
+- In the Sentinel clinic, check the surgery checklist and power quote first. After a move, repeat the requested checks. Use **Confirm transfer checks**, **File recovery check** and **Sign completed observation** when available. If support changes, check which readings need updating.
+
+## Follow-up and payment
+
+After an interview and exam, some patients can return in two days. If **Follow-up** appears with a date, confirm it before ending care. Check bookings and delays under [Receive referrals](../../systems/referrals/) at an empty bed.
+
+Use **Plan & costs** for an estimate. When **Settling the bill…** appears, wait for the paid amount. Finish any remaining counter decisions or open [Case review](../../systems/case-review/) to check deductions and the payer.
 
 <WikiShot name="discharge-record" version="0.17.40" alt="Closed treatment record showing that the patient went home and listing the supplies used" caption="After a local discharge, the treatment record says the patient went home and lists the stock used." />
 

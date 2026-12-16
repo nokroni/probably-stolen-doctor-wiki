@@ -1,19 +1,36 @@
 ---
 title: Your first shift
-description: Switch to Steam’s open beta, set up your Doctor shop, and welcome your first patient.
+description: Enable Doctor 1.3.3, set up your clinic, and welcome your first patient. Includes the optional Steam beta.
 ---
 
 import WikiShot from '../../../components/WikiShot.astro';
 
 import { Aside, LinkCard, Steps } from '@astrojs/starlight/components';
 
+## Enable Doctor 1.3.3
+
+Subscribe to [Doctor on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3845472417). Once the download finishes, open **Mods** on the main menu. Enable **Doctor · Shop Clinic**, check for **1.3.3**, and restart the game.
+
+## Korean translation files
+
+Doctor includes English, Simplified Chinese, Japanese and Korean. Choose Korean in the game if offered. To switch only Doctor, quit the game and save a UTF-8 file named `ko.override.csv` inside the mod’s `Localization` folder. Put `doctor_language,ko` on the first line, then restart.
+
+To change a few lines, copy the matching rows from the installed version of `ko.csv`. Keep the keys and placeholders intact and omit the column header. This example switches Doctor to Korean and replaces the pulse check label.
+
+```csv
+doctor_language,ko
+ui_check_pulse,맥박 짚기
+```
+
+The mod looks in `ko.override.csv`, then `ko.csv`, then `en.csv`. Keep a backup outside the Workshop folder before updates. Delete the first line or use `doctor_language,auto` to follow the game language again.
+
 ## Switch to Steam’s open beta
 
-You can play Doctor 1.1.19 on the regular game or the open beta. To try the beta, quit Probably Stolen and open the Steam desktop app.
+To try the open beta, quit Probably Stolen and open the Steam desktop app.
 
 1. In **Library**, right-click **Probably Stolen** and choose **Properties…**
 2. Open **Game Versions & Betas**. Under **Selected Game Version**, select **`open_beta` (Open Beta Branch)**.
-3. Let Steam finish the download, then launch the game. Open **Mods** on the main menu and check that **Doctor · Shop Clinic** is enabled and shows version **1.1.19**. If you just enabled the mod, restart the game.
+3. Wait for the download to finish, relaunch the game and check **Mods** again.
 
 To return to the regular game, select **Default Public Version** in the same Steam panel and wait for the download.
 
@@ -25,9 +42,9 @@ To return to the regular game, select **Default Public Version** in the same Ste
 
    <WikiShot name="doctor-specialization" version="1.1.19" alt="The Doctor specialization is selected on the new-game screen, with its pale cross badge highlighted." caption="Select the cross badge for the Doctor specialization. In this capture the specialization is labeled 医生." />
 
-2. Find the **BEDSIDE** sign just below the shop’s display window. Inside, **Open equipment rack** lets you see the fitted starter devices. The starter equipment is marked **Shabby**. The M2 monitor and portable AED each start with a charged **100-unit Energy Cell**. You can leave the starter setup fitted and return to the counter.
+2. Click **BEDSIDE** below the display case. If you've installed the sink, look below it, left of the counter. At the empty bed, choose **Gear map** to see the names beside the devices. **Open equipment rack** shows what's fitted. The starter equipment is marked **Shabby**. The M2 monitor and portable AED each start with a charged **100-unit Energy Cell**. Leave them fitted. Before you return to the counter, you can set three favorite actions under **Shortcuts**.
 
-3. Raise the shutter and greet the first visitor. The first appointment is a guided drill with a training manikin. Accept it at the window, then follow the dialogue along the bottom of the bedside screen. A bright border marks the control to use. When the drill ends, return to the counter to finish the conversation.
+3. Raise the shutter and greet the first visitor. The first appointment is a guided drill with a training manikin. Accept it at the window, then follow the dialogue along the bottom of the bedside screen. A yellow outline marks the next control. When the drill ends, return to the counter to finish the conversation.
 
 </Steps>
 
@@ -43,7 +60,7 @@ From your second clinic shift, place the **Doctor license plate** directly in th
 
 Speak to the person at the window. Some customers ask for medicine first. When they mention a symptom, you may be able to ask a follow-up question. If the person who needs care is present and your clinic can help, look for the option to examine or admit them.
 
-Read the intake and the patient's budget before accepting. The bedside timer starts at admission. Start with the immediate problem or use **Body exam** if the patient is stable. After treatment, check how they responded and choose **Select diagnosis** before discharge or handover. Wait for the ending control to turn green.
+Read the intake and the patient's budget before accepting. The bedside timer starts at admission. Start with the immediate problem or use **Body exam** if the patient is stable. After treatment, follow the observation timer at the foot of the bed. If it says **No action needed**, let the timer run. If a step is missing, click the prompt with the arrow. It can take you straight to **Select diagnosis**. Open **Plan & costs** to check the bill and satisfaction before confirming discharge or handover.
 
 ## Finish the shift
 
@@ -53,10 +70,10 @@ Read the intake and the patient's budget before accepting. The bedside timer sta
 
 ### Joining after another specialization
 
-Call **Joe Wild’s Assistant** on the shop phone and choose **Browse Wild’s Service**. In Wild’s Network, scroll down the **Basic** tab to **Referral** and select **Intern Doctor referral**. Registration has a base price of **100**. Check the displayed quote. Wild’s Favor goes toward the price, and Credits cover the balance.
+Call **Joe Wild’s Assistant** on the shop phone and choose **Browse Wild’s Service**. In Wild’s Network, open **Basic → Doctor** and select **Intern Doctor referral**. Registration has a base price of **100**. Check the displayed quote. Wild’s Favor goes toward the price, and Credits cover the balance.
 
 Open the shop as usual. Joe comes to the window and quotes the tools and supplies you’re missing, up to **210 Credits**. You can accept or ask him to come back in seven in-game days. After registering, put your license plate in the display case and take the manikin drill on your first clinic shift the next day.
 
-<WikiShot name="intern-registration-en" version="0.17.48" alt="The selected Intern Doctor referral card in the Referral section of Wild’s Network" caption="Scroll down to Referral on the Basic tab. The panel on the left shows the name of the selected card." />
+<WikiShot name="intern-registration-en" version="0.17.48" alt="The selected Intern Doctor referral card in the Referral section of Wild’s Network" caption="This older screen shows the intern card under Referral. In 1.3.3, find it under Basic → Doctor." />
 
-<LinkCard title="Find your way around the bedside" description="The body chart, monitor, fast medicine access, and when to finish a visit." href="../bedside/" />
+<LinkCard title="Find your way around the bedside" description="Find the devices, select a body site and see what’s left before handover." href="../bedside/" />

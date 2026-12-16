@@ -4,7 +4,7 @@ description: 无剧透的医生模组玩家手册，介绍如何布置床旁设�
 template: splash
 hero:
   title: 店内诊所手册
-  tagline: 布置床旁设备，熟悉操作，出诊前查一查要用的器材和药品。
+  tagline: 医生专精 1.3.3 · 从摆好执照牌，到第一次独立接诊。
   image:
     file: ../../../assets/clinic-monitor.png
     alt: 医生模组中的像素风床旁监护仪
@@ -22,13 +22,20 @@ hero:
 import { LinkCard } from '@astrojs/starlight/components';
 
 <div class="wiki-links">
-  <LinkCard title="认识床旁界面" description="找到全身检查、设备控制和床旁手册。" href="./start/bedside/" />
+  <LinkCard title="认识床旁界面" description="看图找设备、测血压、送检样本，弄清交接前还差哪一步。" href="./start/bedside/" />
   <LinkCard title="读懂床旁监护仪" description="对照游戏画面学看心电、呼吸波形和生命体征。" href="./start/monitor/" />
-  <LinkCard title="用训练假人练习" description="按自己的节奏练习包扎，熟悉检查到结束的流程。" href="./start/practice/" />
+  <LinkCard title="从主菜单练习包扎" description="按自己的节奏练习包扎，熟悉检查到结束的流程。" href="./start/practice/" />
   <LinkCard title="物品与设备" description="查询监护仪、医疗器材、药品、制备材料和可兼容的原版物品。" href="./reference/items/" />
   <LinkCard title="床旁操作" description="查找操作入口，需要的器材和确认方式。" href="./reference/procedures/" />
   <LinkCard title="症状与病症" description="从看到的症状出发，对照可能的病因，再找下一步要做的检查。" href="./reference/conditions/" />
   <LinkCard title="诊所系统" description="查询执照、转诊、店铺费用、设备供电与药品制备。" href="./reference/systems/" />
 </div>
 
-<p class="wiki-edition">医生模组 1.1.19 · <a href="./start/first-shift/#在-steam-切换到公开测试版">切换 Steam 公开测试版</a> · <a href="./reference/items/power/#反应堆的存电怎么抵扣电费">反应堆供电</a> · <a href="./licensing/">许可与素材来源</a></p>
+## 从 1.1.21 升上来？
+
+- [床旁换了位置](./start/bedside/)。找不到机器就点「认设备」。贴片和采样会自动接上下一步，做手势时可以点「看示范」。
+- [空床接收转诊，打烊后再补货](./reference/systems/referrals/)。想先练一遍，在[练习病历](./start/practice/)里找 B1 到 B4，看看包扎后为什么还会出血。
+- [查看留观与交接条件](./reference/procedures/ending-a-visit/)。想知道哪一步扣了分，结案后去看[病例复盘](./reference/systems/case-review/)。
+- [韩语和自定义译文](./start/first-shift/#韩语与自定义译文) · [Steam 更新日志](https://steamcommunity.com/sharedfiles/filedetails/changelog/3845472417)
+
+<p class="wiki-edition">医生模组 1.3.3 · <a href="./start/first-shift/#在-steam-切换到公开测试版">切换 Steam 公开测试版</a> · <a href="./reference/items/power/#反应堆的存电怎么抵扣电费">反应堆供电</a> · <a href="./licensing/">许可与素材来源</a></p>

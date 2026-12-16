@@ -6,6 +6,8 @@ interface Props {
 const { language = 'en' } = Astro.props;
 const copy = language === 'zh-CN' ? {
   title: '床旁界面示意',
+  tools: '操作面板',
+  tabs: '检查 · 处置 · 用药 · 支持',
   body: '患者',
   sides: '屏幕左侧是病人的右侧',
   monitor: '监护仪',
@@ -13,9 +15,11 @@ const copy = language === 'zh-CN' ? {
   hint: '我',
   hintDetail: '不知道先做什么时，看左下角',
   actions: '底部操作栏',
-  actionsDetail: '全身检查 · 转交医疗舱 · 停止操作',
+  actionsDetail: '留观进度 · 去向与费用 · 交接',
 } : {
   title: 'Bedside layout at a glance',
+  tools: 'Action panel',
+  tabs: 'Tests · Procedures · Medicines · Support',
   body: 'Patient',
   sides: 'The patient’s right is on your left',
   monitor: 'Monitor',
@@ -23,13 +27,14 @@ const copy = language === 'zh-CN' ? {
   hint: 'Me',
   hintDetail: 'Look to the lower left for your next step',
   actions: 'Bottom controls',
-  actionsDetail: 'Body exam · Medbay handover · Stop controls',
+  actionsDetail: 'Observation · Plan & costs · Handover',
 };
 ---
 
 <figure class="clinic-diagram" lang={language}>
   <figcaption>{copy.title}</figcaption>
   <div class="layout">
+    <div class="tools tile"><strong>{copy.tools}</strong><span>{copy.tabs}</span></div>
     <div class="body tile">
       <div class="outline" aria-hidden="true">
         <i class="head"></i><i class="torso"></i><i class="left-arm"></i><i class="right-arm"></i>
@@ -66,11 +71,14 @@ const copy = language === 'zh-CN' ? {
 
   .layout {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: .45rem;
   }
 
-  .tile {
+  .actions { grid-column: span 2; }
+
+  .layout > .tile {
+    margin: 0;
     display: grid;
     align-content: center;
     justify-items: start;
@@ -121,7 +129,9 @@ const copy = language === 'zh-CN' ? {
   .left-leg { grid-area: 3 / 2 / 4 / 3; }
   .right-leg { grid-area: 3 / 3 / 4 / 4; }
 
-  @media (max-width: 26rem) {
+  @media (max-width: 38rem) {
+    .layout { grid-template-columns: 1fr; }
+    .actions { grid-column: auto; }
     .clinic-diagram { padding: .7rem; }
     .tile { padding: .55rem; }
   }
